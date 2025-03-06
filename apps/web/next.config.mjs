@@ -1,5 +1,8 @@
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
 import withBundleAnalyzer from '@next/bundle-analyzer'
 import defaultNextConfig from '@sushiswap/nextjs-config'
+
 
 const bundleAnalyzer = withBundleAnalyzer({
   enabled: false && process.env.NODE_ENV !== 'development',
@@ -93,4 +96,4 @@ const nextConfig = bundleAnalyzer({
   },
 })
 
-export default nextConfig
+export default nextConfig;
