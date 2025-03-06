@@ -1,4 +1,7 @@
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
 import sharedConfig from '@sushiswap/tailwindcss-config'
+
 
 // @ts-check
 /** @type {import('tailwindcss').Config} */
@@ -28,4 +31,4 @@ const tailwindConfig = {
   },
 }
 
-export default tailwindConfig
+export default tailwindConfig;
